@@ -13,6 +13,18 @@ This means you can store data such as a `User ID` or `Job ID` in a separate colu
 The `MultiLogger` allows you to configure several different loggers to be used at once with different settings for each logger.
 
 Usage is in the form of:
+app.config
+```
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+	<configSections>
+		<section name="LoggerSettings" type="Chinchilla.Logging.Configuration.LoggerSettingsConfigurationSection, Chinchilla.Logging" />
+	</configSections>
+	<LoggerSettings EnableInfo="true" EnableProgress="false" EnableSensitive="false" EnableDebug="false" EnableWarning="true" EnableError="true" EnableFatalError="true" EnableThreadedLogging="true" ModuleName="MyCompany" Instance="MyApplication" EnvironmentInstance="Server1" Environment="Production" EnableThreadedLoggingOutput="true" UseApplicationInsightTelemetryHelper="false" UsePerformanceCounters="false" SqlDatabaseLogsConnectionStringName="SqlDatabaseLogs.Local" SqlDatabaseTableName="Logs" />
+</configuration>
+```
+
+Program.cs
 ```
 static void Main()
 {
