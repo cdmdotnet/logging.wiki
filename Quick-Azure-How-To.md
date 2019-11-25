@@ -73,7 +73,7 @@ For the .NET Core, add the following to your `settings.json`
 			"EnableLogDebug": false,
 			"EnableLogWarning": true,
 			"EnableLogError": true,
-			"EnableLogFatalError": "rue,
+			"EnableLogFatalError": true,
 			"EnableLogThreadedLogging": true,
 			"ModuleName": "MyCompany",
 			"Instance": "MyApplication",
